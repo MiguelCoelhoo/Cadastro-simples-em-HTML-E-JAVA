@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+       <meta name="author" content="Miguel Coelho">
+       <meta charset="UTF-8">
+       <title>Página de Cadastro</title>
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Cadastro</title>
+       <script src="cadastro_java.js"></script>
+</head>
+<body>
+       <h2>Cadastro</h2>
+       
+       <form onsubmit="return processarDados()">
+              <label for="nome">Digite seu nome:</label>
+              <input type="text" name="nome" id="nome"><br>
+
+              <label for="sobrenome">Digite seu sobrenome: </label>
+              <input type="text" name="sobrenome" id="sobrenome"><br>
+
+              <label for="endereco">Digite seu endereço: </label>
+              <input type="text" name="endereco" id="endereco"><br>
+
+              <label for="idade">Digite sua idade: </label>
+              <input type="text" name="idade" id="idade"><br>
+
+              <input type="reset" name="Limpar" value="Limpar">
+              <input type="submit" name="submit" value="Enviar">
+       </form>
+
+<div id="resultado"></div>
+</body>
+</html>
